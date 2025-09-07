@@ -1,0 +1,82 @@
+.container{
+  border: 5px solid ;
+  width: 500px;
+  height: 600px;
+  margin-left: 500px;
+  border-radius: 50px;
+  overflow: scroll;
+  scrollbar-width: none;
+  background-image: url(https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png);
+}
+.header{
+  position: fixed;
+  background-color: green;
+  border-radius:40px 50px 0px 0px;
+  font-size: 40px;
+  height: 70px;
+}
+img{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+h3{
+  display: inline-block;
+  font-size: 20px;
+  margin-right: 120px;
+  padding-bottom: 100px;
+}
+span{
+  margin-right: 20px;
+  font-size: xx-large;
+}
+.date{
+  top: 70px;
+  position: sticky;
+  margin-left: 200px;
+  background-color: bisque;
+  margin-right: 180px;
+  border-radius: 50px;
+  font-size: x-large;
+}
+.left{
+  margin-left: auto;
+  max-width: 50%;
+  border-radius: 50px;
+  background-color: lightgray;
+  width: fit-content;
+  padding: 10px;
+  margin-bottom: 4px;
+}
+.right{
+  margin-right: auto;
+  max-width: 50%;
+  border-radius: 50px;
+  background-color: lightgray;
+  width: fit-content;
+  padding: 10px;
+  margin-bottom: 4px;
+}
+.footer{
+  font-size: 30px;
+  padding-left: 20px;
+  background-color: white;
+  border-radius: 50px;
+  margin-bottom: 5px;
+margin-top:5px;
+padding-top: 5px;
+position: fixed;
+bottom: 130px;
+}
+input{
+  border:0;
+  padding-bottom: 10px;
+  margin-right: 40px;
+}
+.circle{
+  background-color: green;
+  position: fixed;
+  border-radius: 50%;
+  padding: 10px;
+}
